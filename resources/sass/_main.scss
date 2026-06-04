@@ -1,0 +1,68 @@
+main {
+    background-color: $dark-color;
+    color: white;
+    padding-bottom: 20px;
+    position: relative;
+
+    .comics-grid {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .current-series-label {
+        background-color: $primary;
+        color: white;
+        display: inline-block;
+        margin: 0;
+        padding: 10px 30px;
+        font-size: 1.2rem;
+        transform: translateY(-50%);
+    }
+
+    .load-more {
+        text-align: center;
+        margin-top: 30px;
+
+        button {
+            background-color: $primary;
+            color: white;
+            border: none;
+            padding: 10px 50px;
+            font-weight: bold;
+            text-transform: uppercase;
+            cursor: pointer;
+            &:hover {
+                filter: brightness(1.2);
+            }
+        }
+    }
+
+    .shop-nav {
+        background-color: $primary;
+        padding: 50px 0;
+        position: relative;
+        z-index: 10;
+
+        ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 40px;
+
+            li a {
+                font-size: 0.8rem;
+                font-weight: bold;
+                text-transform: uppercase;
+            }
+        }
+    }
+}
+
+.jumbotron {
+    height: 400px;
+    background-position: center top;
+    background-size: cover;
+    background-image: url("../img/jumbotron.jpg");
+    background-repeat: no-repeat;
+}

@@ -1,0 +1,27 @@
+.header-bottom {
+    background-color: white;
+    padding: 20px 0;
+
+    .navbar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        nav ul {
+            display: flex;
+            gap: 15px;
+            font-weight: 800;
+            font-size: 0.9rem;
+            text-transform: uppercase;
+
+            li {
+                display: flex;
+                align-items: center;
+                &.active {
+                    color: $primary;
+                    border-bottom: 5px solid $primary;
+                }
+            }
+        }
+    }
+}
