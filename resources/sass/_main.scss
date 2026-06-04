@@ -37,23 +37,36 @@ main {
             }
         }
     }
+}
 
-    .shop-nav {
-        background-color: $primary;
-        padding: 50px 0;
-        position: relative;
-        z-index: 10;
+.shop-nav {
+    background-color: $primary;
+    padding: 50px 0;
+    position: relative;
+    z-index: 10;
+    color: white;
 
-        ul {
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            gap: 40px;
+    ul {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+        margin: 0;
 
-            li a {
+        li {
+            a {
+                display: flex;
+                align-items: center;
+                gap: 15px;
                 font-size: 0.8rem;
                 font-weight: bold;
                 text-transform: uppercase;
+
+                img {
+                    height: 55px;
+                    max-width: 50px;
+                    object-fit: contain;
+                }
             }
         }
     }

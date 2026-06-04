@@ -11,11 +11,14 @@
     <title>DC Comics</title>
 </head>
 <body class="">
+
     @include('partials.header')
 
     <main>
         @yield('content')
     </main>
+
+    @include('partials.shop_nav')
 
     @include('partials.footer')
     
