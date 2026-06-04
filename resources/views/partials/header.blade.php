@@ -22,10 +22,7 @@ $menu = config('menu');
                         @endforeach
                     </ul>
                 </nav>
-                <div class="navbar-search">
-                    <input type="text" placeholder="Search">
-                </div>
-                </div>
+              </div>
             </div>
         </div>
     </div>

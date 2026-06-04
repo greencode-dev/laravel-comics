@@ -9,9 +9,10 @@
 
         nav ul {
             display: flex;
+            font-family: $font-family-condensed;
             gap: 15px;
             font-weight: 800;
-            font-size: 0.9rem;
+            font-size: 1rem;
             text-transform: uppercase;
 
             li {

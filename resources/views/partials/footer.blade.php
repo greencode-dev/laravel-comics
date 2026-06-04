@@ -49,4 +49,22 @@
             </div>
         </div>
     </div>
+
+    <div class="footer-bottom">
+        <div class="container">
+            <div class="footer-left">
+                <button class="btn-signup">Sign-up now!</button>
+            </div>
+            <div class="footer-right">
+                <span>Follow us</span>
+                <div class="socials">
+                    <a href="#"><img src="{{ Vite::asset('resources/img/footer-facebook.png') }}" alt="Facebook"></a>
+                    <a href="#"><img src="{{ Vite::asset('resources/img/footer-twitter.png') }}" alt="Twitter"></a>
+                    <a href="#"><img src="{{ Vite::asset('resources/img/footer-youtube.png') }}" alt="YouTube"></a>
+                    <a href="#"><img src="{{ Vite::asset('resources/img/footer-pinterest.png') }}" alt="Pinterest"></a>
+                    <a href="#"><img src="{{ Vite::asset('resources/img/footer-periscope.png') }}" alt="Periscope"></a>
+                </div>
+            </div>
+        </div>
+    </div>
 </footer>

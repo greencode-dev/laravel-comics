@@ -12,12 +12,15 @@ main {
 
     .current-series-label {
         background-color: $primary;
+        font-family: $font-family-condensed;
         color: white;
         display: inline-block;
         margin: 0;
-        padding: 10px 30px;
+        padding: 10px 25px;
         font-size: 1.2rem;
         transform: translateY(-50%);
+        text-transform: uppercase;
+        font-weight: bold;
     }
 
     .load-more {
@@ -57,6 +60,7 @@ main {
             a {
                 display: flex;
                 align-items: center;
+                font-family: $font-family-condensed;
                 gap: 15px;
                 font-size: 0.8rem;
                 font-weight: bold;
