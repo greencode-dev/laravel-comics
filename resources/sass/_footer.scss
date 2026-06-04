@@ -1,5 +1,43 @@
 .footer-top {
     background-image: url("../img/footer-bg.jpg");
     background-size: cover;
-    padding: 40px 0;
+    overflow: hidden; // Necessario se il logo di sfondo è molto grande
+
+    .container {
+        display: flex;
+        justify-content: space-between;
+        // Logo DC grande posizionato a destra
+        background-image: url("../img/dc-logo-bg.png");
+        background-repeat: no-repeat;
+        background-position: right center;
+    }
+
+    .links-container {
+        display: flex;
+        padding: 40px 0;
+        gap: 30px;
+
+        .col {
+            h4 {
+                color: white;
+                text-transform: uppercase;
+                font-weight: bold;
+                margin-bottom: 15px;
+                font-size: 1.1rem;
+            }
+
+            ul {
+                padding-left: 0;
+                margin-bottom: 20px;
+
+                li a {
+                    color: #959595;
+                    font-size: 0.8rem;
+                    &:hover {
+                        color: white;
+                    }
+                }
+            }
+        }
+    }
 }
